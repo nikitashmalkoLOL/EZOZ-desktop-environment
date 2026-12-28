@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Редактор EZOZ
+Exec=ezoz-apps --editor %f
+Icon=ezoz-editor
+Categories=Utility;TextEditor;
+MimeType=text/plain;

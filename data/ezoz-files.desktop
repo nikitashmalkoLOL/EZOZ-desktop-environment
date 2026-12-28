@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Проводник EZOZ
+Exec=ezoz-shell --files %u
+Icon=ezoz-files
+Categories=System;FileManager;
+MimeType=inode/directory;

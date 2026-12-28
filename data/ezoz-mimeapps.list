@@ -1,0 +1,18 @@
+[Default Applications]
+video/mp4=org.ezoz.Player.desktop
+video/x-matroska=org.ezoz.Player.desktop
+video/webm=org.ezoz.Player.desktop
+audio/mpeg=org.ezoz.Player.desktop
+audio/flac=org.ezoz.Player.desktop
+audio/x-wav=org.ezoz.Player.desktop
+audio/ogg=org.ezoz.Player.desktop
+audio/mp4=org.ezoz.Player.desktop
+image/png=org.ezoz.Photos.desktop
+image/jpeg=org.ezoz.Photos.desktop
+image/webp=org.ezoz.Photos.desktop
+image/gif=org.ezoz.Photos.desktop
+text/plain=org.ezoz.Editor.desktop
+text/markdown=org.ezoz.Editor.desktop
+text/x-vala=org.ezoz.Editor.desktop
+application/x-shellscript=org.ezoz.Editor.desktop
+inode/directory=ezoz-files.desktop

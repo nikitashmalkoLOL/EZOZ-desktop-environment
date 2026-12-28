@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Плеер EZOZ
+Exec=ezoz-apps --player %U
+Icon=ezoz-player
+Categories=AudioVideo;Player;
+MimeType=video/mp4;video/x-matroska;video/webm;audio/mpeg;audio/flac;audio/ogg;audio/x-wav;

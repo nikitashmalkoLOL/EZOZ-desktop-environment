@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Терминал EZOZ
+Exec=ezoz-apps --terminal
+Icon=ezoz-terminal
+Categories=System;TerminalEmulator;

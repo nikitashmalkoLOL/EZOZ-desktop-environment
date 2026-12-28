@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Фото EZOZ
+Exec=ezoz-apps --photos %f
+Icon=ezoz-photos
+Categories=Graphics;Viewer;
+MimeType=image/png;image/jpeg;image/webp;image/gif;

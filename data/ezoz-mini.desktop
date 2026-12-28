@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=EZOZ Mini
+Comment=Минимальный DE
+Exec=/usr/bin/ezoz-session
+Type=Application
+DesktopNames=EZOZ

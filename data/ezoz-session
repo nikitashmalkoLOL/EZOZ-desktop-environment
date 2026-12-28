@@ -1,0 +1,13 @@
+#!/bin/sh
+export XDG_CURRENT_DESKTOP=EZOZ:wlroots
+export XDG_SESSION_TYPE=wayland
+export XKB_DEFAULT_LAYOUT="${XKB_DEFAULT_LAYOUT:-us,ru}"
+export XKB_DEFAULT_OPTIONS="grp:alt_shift_toggle,grp:win_space_toggle"
+command -v xdg-user-dirs-update >/dev/null && xdg-user-dirs-update
+dir="${XDG_CONFIG_HOME:-$HOME/.config}/ezoz-mini"
+mkdir -p "$dir"
+for f in rc.xml autostart; do
+    [ -e "$dir/$f" ] || cp "/usr/share/ezoz-mini/$f" "$dir/$f"
+done
+[ -n "$DBUS_SESSION_BUS_ADDRESS" ] && exec labwc -C "$dir"
+exec dbus-run-session labwc -C "$dir"

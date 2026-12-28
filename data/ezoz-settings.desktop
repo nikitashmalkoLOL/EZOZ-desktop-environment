@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Настройки EZOZ
+Exec=ezoz-shell --settings
+Icon=ezoz-settings
+Categories=Settings;
